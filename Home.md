@@ -3,6 +3,7 @@ Welcome to the pandas-mentoring wiki!
 
 ### For contributors
 - [Send a pull request](https://github.com/python-sprints/pandas-mentoring/wiki/How-to-send-a-pull-request-from-your-forked-repo)
+- [Contributing to pandas](https://pandas-docs.github.io/pandas-docs-travis/development/contributing.html#version-control-git-and-github)
 
 ### External links
 - [Sphinx doc](http://www.sphinx-doc.org/en/master/)
